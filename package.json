@@ -9,7 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "geist": "^1.9.2",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "lucide-react": "^1.89.0",
     "motion": "^15.0.2",
     "next": "16.5.1",

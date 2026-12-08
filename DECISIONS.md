@@ -10,13 +10,20 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **`trailingSlash: true`**: clean folder-style URLs that work on any static host.
 - **Tailwind CSS v4**: utility-first and consistent spacing tokens; it's in the agreed stack.
 - **Motion + Lucide**: installed now, used only for purposeful animation and icons.
-- **Fonts self-hosted via the `geist` npm package** (not `next/font/google`): no third-party font request at runtime, and the build doesn't depend on Google Fonts. *Typeface itself is provisional until the visual direction is chosen.*
+- **Fonts self-hosted via `@fontsource-variable` (Inter + JetBrains Mono)**: no third-party font request at runtime; the build doesn't depend on Google Fonts.
 - **Content lives in `src/content/` as typed data**, separate from components, so Ameek can edit text without touching UI code.
 - **Contact = mailto + copy-email button, no form**: no backend needed.
 
 ## Design
 
-- *(Pending: visual direction, type scale, colour tokens.)*
+- **Direction: Concept A "Quiet console"** (chosen from three concepts, 2026-12-08): the clearest positioning, it reads well on phones, and it carries cleanly into every section.
+- **Concept B's homelab topology diagram becomes the centrepiece of the Labs section**: it's the strongest proof of hands-on infra, but in the hero it competed with the headline and fell below the fold on mobile.
+- **Tokens** (in `globals.css`): bg `#0b0c0f`, text `#e7e9ee`, muted `#9aa0ab`, faint `#7d8490`, lines `#1d2027` / `#2a2e37`, one accent teal `#4fd1b8` (ink `#06231f`). One accent only: restraint reads as premium.
+- **Type:** Inter for UI and headings (tight tracking on display sizes), JetBrains Mono only for facts/metadata.
+- **Faint grey raised from `#6b7280` to `#7d8490`**: the darker grey failed AA contrast on 13px labels.
+- **Dark-only for now**: a light theme can come later if we want it; no theme toggle.
+- **Mobile nav uses native `<details>`**: works without JavaScript and is keyboard accessible.
+- **Resume buttons are hidden until the PDF exists** (`site.resume.available`): no broken links.
 
 ## Content rules
 

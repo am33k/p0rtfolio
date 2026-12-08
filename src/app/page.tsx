@@ -1,8 +1,13 @@
-// Temporary placeholder until we agree on the visual direction and build the Hero.
+import { Nav } from "@/components/Nav";
+import { Hero } from "@/components/Hero";
+
 export default function Home() {
   return (
-    <main className="flex flex-1 items-center justify-center p-8">
-      <p className="font-mono text-sm opacity-60">Ameek Singh — portfolio rebuild in progress</p>
-    </main>
+    <div className="dot-grid flex flex-1 flex-col">
+      <Nav />
+      <main className="flex-1">
+        <Hero />
+      </main>
+    </div>
   );
 }
