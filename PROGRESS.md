@@ -19,7 +19,6 @@
 - Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
 
 ## Open [CONFIRM] items
-- TryHackMe / HTB: specific completed rooms or paths (resume claims labs; site needs specifics)
 - FixiumX start date (resume has a placeholder; brief says Mar 2026)
 - CyberGuard AI, E-Commerce Dashboard, Auto Theft RF: not on the master resume. Keep, drop, or still to build?
 - Windows 11 VM built yet?

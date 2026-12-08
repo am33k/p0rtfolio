@@ -33,6 +33,7 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Wazuh SIEM on hold** (site + writeups) until it's rebuilt on Proxmox; it moves off VMware Workstation.
 
 - Never show "earned" for certifications that aren't earned, only "In progress" or "Planned".
+- **TryHackMe / Hack The Box omitted** from the site and the public resume until specific completed rooms or paths can be shown.
 - No phone number on the site. No overall GPA.
 - Redact IPs, hostnames, usernames, MACs and keys from every screenshot and diagram.
 - The education entry is easy to update. The planned university transfer is not mentioned on the site.
