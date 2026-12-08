@@ -4,7 +4,7 @@
 - **Session 1 (2026-12-08):** scaffolded Next.js 16 + TypeScript + Tailwind v4, static export configured, Motion + Lucide installed, self-hosted Geist fonts, placeholder home page. `npm run build` and `npm run lint` pass.
 
 ## In progress
-- Choosing where the repo lives (GitHub repo name / local folder).
+- Repo: github.com/am33k/p0rtfolio (remote set; waiting on GitHub link to push).
 - Choosing the visual direction.
 
 ## Next
