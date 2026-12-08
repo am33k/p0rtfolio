@@ -16,10 +16,10 @@
 ## Resolved from master resume (2026-12-08)
 - Best Buy titles: Senior Advisor, Computing Department (Feb–Oct 2025); Geek Squad In-Store Technician (Sept 2024–Feb 2025); Computing Sales Associate (Feb 2023–Sept 2024).
 - Certs: CCNA (Cisco Networking Academy coursework), In progress · Security+, In progress · Network+, Planned.
+- FixiumX start date: Mar 2026 (fill the master resume's placeholder too).
 - Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
 
 ## Open [CONFIRM] items
-- FixiumX start date (resume has a placeholder; brief says Mar 2026)
 - CyberGuard AI, E-Commerce Dashboard, Auto Theft RF: not on the master resume. Keep, drop, or still to build?
 - Windows 11 VM built yet?
 - Wazuh on the Labs diagram: "in progress" or hidden until rebuilt?
