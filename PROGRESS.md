@@ -13,13 +13,17 @@
 2. Build Labs (Proxmox homelab first, with the topology diagram; add Wazuh after the rebuild).
 3. Provide resume PDF → `public/resume/ameek-singh-resume.pdf`, then set `site.resume.available = true`.
 
+## Resolved from master resume (2026-12-08)
+- Best Buy titles: Senior Advisor, Computing Department (Feb–Oct 2025); Geek Squad In-Store Technician (Sept 2024–Feb 2025); Computing Sales Associate (Feb 2023–Sept 2024).
+- Certs: CCNA (Cisco Networking Academy coursework), In progress · Security+, In progress · Network+, Planned.
+- Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
+
 ## Open [CONFIRM] items
-- Best Buy official job titles
-- Cert statuses (CCNA, Security+, Network+)
-- TryHackMe / HTB, only with specific completed rooms or paths
+- TryHackMe / HTB: specific completed rooms or paths (resume claims labs; site needs specifics)
+- FixiumX start date (resume has a placeholder; brief says Mar 2026)
+- CyberGuard AI, E-Commerce Dashboard, Auto Theft RF: not on the master resume. Keep, drop, or still to build?
 - Windows 11 VM built yet?
-- CyberGuard AI: what it does and its status
-- OK to name the client sites (Leesha Luxe, RG Designerz)?
-- E-Commerce Dashboard and Auto Theft RF: do they exist, and what's their status?
+- Wazuh on the Labs diagram: "in progress" or hidden until rebuilt?
+- OK to name the client sites (Leesha Luxe, RG Designerz)? (Named on resume.)
 - Which repos are public
 - Contact email (Gmail or custom domain)
