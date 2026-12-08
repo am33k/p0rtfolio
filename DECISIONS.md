@@ -23,6 +23,9 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Faint grey raised from `#6b7280` to `#7d8490`**: the darker grey failed AA contrast on 13px labels.
 - **Dark-only for now**: a light theme can come later if we want it; no theme toggle.
 - **Mobile nav uses native `<details>`**: works without JavaScript and is keyboard accessible.
+- **Topology diagram is HTML, not an image or SVG**: it reflows to a single column on phones and stays accessible text.
+- **Status badges** (Active / Complete / In progress / Planned / Archived) come from typed content; roadmap items always show Planned.
+- **GitHub icon is an inline SVG**: Lucide removed brand icons.
 - **Resume buttons are hidden until the PDF exists** (`site.resume.available`): no broken links.
 
 ## Content rules

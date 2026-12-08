@@ -5,12 +5,13 @@
 - **Session 1 (2026-12-08):** scaffolded Next.js 16 + TypeScript + Tailwind v4, static export configured, Motion + Lucide installed, self-hosted fonts. `npm run build` and `npm run lint` pass.
 
 ## In progress
+- Labs section built: Proxmox homelab card + topology diagram + Roadmap (AD attack lab, network hardening). Content in `src/content/labs.ts`.
 - Nothing mid-flight. Repo: github.com/am33k/p0rtfolio (pushing directly to `main`).
 
 ## Next
 - Writeups section planned (see DECISIONS). Hidden until 2–3 real posts exist. Wazuh content on hold until the rebuild on Proxmox is done.
 1. Define typed content models in `src/content/` (experience, labs, projects, skills, education).
-2. Build Labs (Proxmox homelab first, with the topology diagram; add Wazuh after the rebuild).
+2. Labs: add homelab screenshots (redacted) once the repo has them; add Wazuh after the Proxmox rebuild.
 3. Provide resume PDF → `public/resume/ameek-singh-resume.pdf`, then set `site.resume.available = true`.
 
 ## Resolved from master resume (2026-12-08)
@@ -21,5 +22,5 @@
 
 ## Open [CONFIRM] items
 - OK to name the client sites (Leesha Luxe, RG Designerz)? (Named on resume.)
-- Which repos are public
+- Which repos are public (Labs links github.com/am33k/homelab; brief says public, verify)
 - Contact email (Gmail or custom domain)
