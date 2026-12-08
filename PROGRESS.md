@@ -20,9 +20,6 @@
 - Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
 
 ## Open [CONFIRM] items
-- How to treat older dev projects (TaskFlow, Weather API, Analytics Dashboard, NASA): compact "Earlier development work" list, or drop?
-- Windows 11 VM built yet?
-- Wazuh on the Labs diagram: "in progress" or hidden until rebuilt?
 - OK to name the client sites (Leesha Luxe, RG Designerz)? (Named on resume.)
 - Which repos are public
 - Contact email (Gmail or custom domain)
