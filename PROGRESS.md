@@ -8,17 +8,17 @@
 - Choosing the visual direction.
 
 ## Next
+- Writeups section planned (see DECISIONS). Hidden until 2–3 real posts exist. Wazuh content on hold until the rebuild on Proxmox is done.
 1. Lock visual direction → colour tokens, type scale, spacing in `globals.css` + `DECISIONS.md`.
 2. Define typed content models in `src/content/` (experience, labs, projects, skills, education).
 3. Build the Hero section.
-4. Build Labs (Proxmox homelab, Wazuh SIEM).
+4. Build Labs (Proxmox homelab first; add Wazuh after the rebuild).
 
 ## Open [CONFIRM] items
 - Best Buy official job titles
 - Cert statuses (CCNA, Security+, Network+)
 - TryHackMe / HTB, only with specific completed rooms or paths
 - Windows 11 VM built yet?
-- Wazuh rebuild: VMware Workstation or Proxmox?
 - CyberGuard AI: what it does and its status
 - OK to name the client sites (Leesha Luxe, RG Designerz)?
 - E-Commerce Dashboard and Auto Theft RF: do they exist, and what's their status?

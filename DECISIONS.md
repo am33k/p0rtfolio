@@ -20,6 +20,11 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 
 ## Content rules
 
+- **Writeups section** (technical lab writeups as MDX, not a general blog): recruiters and SOC leads value documented hands-on work more than opinion posts.
+- **Writeups stay hidden until 2–3 real posts exist**: an empty or one-post blog looks worse than no blog.
+- **Section order:** Hero → About → Labs → Projects → Writeups → Experience → Skills → Education & Certs → Contact.
+- **Wazuh SIEM on hold** (site + writeups) until it's rebuilt on Proxmox; it moves off VMware Workstation.
+
 - Never show "earned" for certifications that aren't earned, only "In progress" or "Planned".
 - No phone number on the site. No overall GPA.
 - Redact IPs, hostnames, usernames, MACs and keys from every screenshot and diagram.
