@@ -20,7 +20,8 @@
 - Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
 
 ## Open [CONFIRM] items
-- CyberGuard AI, E-Commerce Dashboard, Auto Theft RF: not on the master resume. Keep, drop, or still to build?
+- CyberGuard AI: keep or drop? (E-Commerce Dashboard + Auto Theft RF dropped.)
+- How to treat older dev projects (TaskFlow, Weather API, Analytics Dashboard, NASA): compact "Earlier development work" list, or drop?
 - Windows 11 VM built yet?
 - Wazuh on the Labs diagram: "in progress" or hidden until rebuilt?
 - OK to name the client sites (Leesha Luxe, RG Designerz)? (Named on resume.)
