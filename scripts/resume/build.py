@@ -21,7 +21,7 @@ def inline(s):
     s=re.sub(r"\*(.+?)\*",r"<i>\1</i>",s)
     return s
 story=[Paragraph("AMEEK SINGH",name),Paragraph("IT Support | Networking | Building toward Security",tag),
- Paragraph('Markham, ON | singhameek3@gmail.com | <link href="https://www.linkedin.com/in/ameek-singh-65094a211">linkedin.com/in/ameek-singh-65094a211</link> | <link href="https://github.com/am33k">github.com/am33k</link>',contact)]
+ Paragraph('Markham, ON | singhameek3@gmail.com | <link href="https://ameeksingh.vercel.app">ameeksingh.vercel.app</link><br/><link href="https://www.linkedin.com/in/ameek-singh-65094a211">linkedin.com/in/ameek-singh-65094a211</link> | <link href="https://github.com/am33k">github.com/am33k</link>',contact)]
 pending=[]
 def flush():
     global pending

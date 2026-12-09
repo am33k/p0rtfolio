@@ -1,6 +1,6 @@
 # Ameek Singh — portfolio
 
-Personal portfolio: IT support today, building toward security.
+Personal portfolio: IT support today, building toward security. Live at **https://ameeksingh.vercel.app**.
 
 **Stack:** Next.js (App Router, static export) · TypeScript · Tailwind CSS v4 · deployed on Vercel.
 
@@ -20,4 +20,4 @@ npm run build    # static site in ./out
 - `public/og.png` — social preview, built by `scripts/og/build.py`.
 - `PROGRESS.md` / `DECISIONS.md` — project log and the reasoning behind design choices.
 
-Set `NEXT_PUBLIC_SITE_URL` once there's a custom domain (otherwise Vercel's production URL is used).
+Set `NEXT_PUBLIC_SITE_URL` when moving to a custom domain (default: https://ameeksingh.vercel.app).

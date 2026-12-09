@@ -13,7 +13,7 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Fonts self-hosted via `@fontsource-variable` (Inter + JetBrains Mono)**: no third-party font request at runtime; the build doesn't depend on Google Fonts.
 - **Content lives in `src/content/` as typed data**, separate from components, so Ameek can edit text without touching UI code.
 - **Contact = mailto + copy-email button, no form**: no backend needed. Email: singhameek3@gmail.com (same as the resume).
-- **SEO URL from `NEXT_PUBLIC_SITE_URL`, falling back to Vercel's production URL**: no hard-coded domain to forget.
+- **SEO URL pinned to `https://ameeksingh.vercel.app`** (override with `NEXT_PUBLIC_SITE_URL` for a custom domain): Vercel's automatic production URL pointed at the original long `p0rtfolio-coral` address.
 - **Social image is a static `public/og.png` rendered from HTML** (not Next's generated route): static export writes the generated one without a file extension, which some hosts serve with the wrong content type.
 - **Contact links (Email, LinkedIn, GitHub) in the hero, full Contact section stays at the bottom**: many recruiters only skim the first screen; the bottom section is the expected closing call to action.
 - **Production hosting on Vercel, not the homelab**: uptime and no exposed home network; self-hosting is a separate lab project.

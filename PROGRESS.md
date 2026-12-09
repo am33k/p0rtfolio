@@ -11,10 +11,11 @@ Nav (+ mobile menu) · Hero · About · Labs (Proxmox homelab + topology diagram
 - Concepts canvas (design history): https://claude.ai/artifact/2gUpphpQ6xW66XWvnQvmWV
 
 ## Since v1.0
+- Live at https://ameeksingh.vercel.app. Canonical/OG/sitemap pinned to it; URL added to the resume header (doc + PDF).
 - Hero: Email / LinkedIn / GitHub links under the buttons, so recruiters can reach out from the first screen.
 
 ## Next
-1. Deploy to Vercel (import `am33k/p0rtfolio`, defaults). Optional: custom domain → set `NEXT_PUBLIC_SITE_URL`.
+1. Optional later: custom domain (e.g. ameeksingh.ca) → add in Vercel, set `NEXT_PUBLIC_SITE_URL`, update resume header.
 2. Add Wazuh SIEM lab to Labs once the Proxmox rebuild is running (already on the resume as "In progress").
 3. Homelab screenshots (redacted) in the Labs card once the `homelab` repo has them.
 4. Writeups section, hidden until 2–3 real posts exist. Ideas: Proxmox homelab build; Wazuh on Proxmox; anonymized real support fixes (symptom → diagnosis → fix).
