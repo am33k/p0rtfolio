@@ -6,13 +6,14 @@
 - **Session 1 (2026-12-08):** scaffolded Next.js 16 + TypeScript + Tailwind v4, static export configured, Motion + Lucide installed, self-hosted fonts. `npm run build` and `npm run lint` pass.
 
 ## In progress
+- "Earlier development work" list added after Experience (`src/content/projects.ts`). Projects removed from nav until there's new work.
 - Experience section built (timeline; Best Buy's three roles grouped; Tim Hortons as one "Earlier" line). Content in `src/content/experience.ts`, matching the resume wording.
 - Labs section built: Proxmox homelab card + topology diagram + Roadmap (AD attack lab, network hardening). Content in `src/content/labs.ts`.
 - Nothing mid-flight. Repo: github.com/am33k/p0rtfolio (pushing directly to `main`).
 
 ## Next
 - Writeup idea: anonymized real support fixes (symptom → diagnosis → fix) from FixiumX / Geek Squad, inspired by chiefgyk3d.com's troubleshooting posts.
-- Build Projects (between Labs and Experience): compact "Earlier development work" list + client websites (confirm naming).
+- Next section: Skills (honest tiers), then Education & Certifications, Contact, then the About section.
 - Writeups section planned (see DECISIONS). Hidden until 2–3 real posts exist. Wazuh content on hold until the rebuild on Proxmox is done.
 1. Define typed content models in `src/content/` (experience, labs, projects, skills, education).
 2. Labs: add homelab screenshots (redacted) once the repo has them; add Wazuh after the Proxmox rebuild.
@@ -24,6 +25,5 @@
 - Projects confirmed on resume: TaskFlow, Weather Data REST API (group), Automated Business Analytics Dashboard (new), NASA Space Apps 2024, client websites, Virtualization & Sysadmin labs (school).
 
 ## Open [CONFIRM] items
-- OK to name the client sites (Leesha Luxe, RG Designerz)? (Named on resume.)
 - Which repos are public (Labs links github.com/am33k/homelab; brief says public, verify)
 - Contact email (Gmail or custom domain)

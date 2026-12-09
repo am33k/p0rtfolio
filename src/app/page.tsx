@@ -2,6 +2,7 @@ import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Labs } from "@/components/Labs";
 import { Experience } from "@/components/Experience";
+import { EarlierWork } from "@/components/EarlierWork";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <Labs />
         <Experience />
+        <EarlierWork />
       </main>
     </div>
   );

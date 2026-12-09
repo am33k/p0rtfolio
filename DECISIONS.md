@@ -45,6 +45,8 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **CyberGuard AI, E-Commerce Dashboard and Auto Theft RF not shown**: real but older dev work; the site focuses on current IT, networking and security work.
 - **Older dev projects (TaskFlow, Weather API, Analytics Dashboard, NASA Space Apps) shown as a compact "Earlier development work" list**, one line each, no case studies: they prove the software foundation without stealing focus from labs.
 - **Homelab diagram shows Kali, Ubuntu Server and Windows 11 VMs; Wazuh stays off** until the Proxmox rebuild is running.
+- **Client websites (Leesha Luxe, RG Designerz) not shown**: private works in progress.
+- **No Projects section or nav link for now**: only older dev work exists, shown as a compact list after Experience. Projects returns when new work (e.g. Helpdesk system) exists.
 - No phone number on the site. No overall GPA.
 - Redact IPs, hostnames, usernames, MACs and keys from every screenshot and diagram.
 - The education entry is easy to update. The planned university transfer is not mentioned on the site.
