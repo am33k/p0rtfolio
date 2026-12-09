@@ -1,6 +1,7 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Labs } from "@/components/Labs";
+import { Experience } from "@/components/Experience";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <Labs />
+        <Experience />
       </main>
     </div>
   );

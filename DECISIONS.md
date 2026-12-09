@@ -32,6 +32,9 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 
 ## Content rules
 
+- **Experience wording mirrors the public resume** (`scripts/resume/resume.md`): recruiters compare the two.
+- **Multi-role employers are one entry with a role timeline** (Best Buy): shows progression Sales → Geek Squad → Senior Advisor at a glance.
+
 - **Writeups section** (technical lab writeups as MDX, not a general blog): recruiters and SOC leads value documented hands-on work more than opinion posts.
 - **Writeups stay hidden until 2–3 real posts exist**: an empty or one-post blog looks worse than no blog.
 - **Section order:** Hero → About → Labs → Projects → Writeups → Experience → Skills → Education & Certs → Contact.
