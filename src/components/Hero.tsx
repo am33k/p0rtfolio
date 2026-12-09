@@ -1,4 +1,6 @@
+import { Mail } from "lucide-react";
 import { hero, site } from "@/content/site";
+import { GitHubIcon, LinkedInIcon } from "./icons";
 
 export function Hero() {
   return (
@@ -20,6 +22,7 @@ export function Hero() {
 
         <p className="max-w-2xl text-lg leading-relaxed text-muted sm:text-[19px]">{hero.intro}</p>
 
+        <div className="flex flex-col gap-5">
         <div className="flex flex-wrap gap-3">
           <a
             href={hero.primaryCta.href}
@@ -35,6 +38,28 @@ export function Hero() {
               Download resume
             </a>
           )}
+        </div>
+
+        <ul aria-label="Contact links" className="-ml-2 flex flex-wrap items-center text-sm text-muted">
+          <li>
+            <a href={`mailto:${site.email}`} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-2 transition-colors hover:text-foreground">
+              <Mail className="size-4" aria-hidden="true" />
+              Email
+            </a>
+          </li>
+          <li>
+            <a href={site.links.linkedin} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-2 transition-colors hover:text-foreground">
+              <LinkedInIcon />
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href={site.links.github} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-2 transition-colors hover:text-foreground">
+              <GitHubIcon />
+              GitHub
+            </a>
+          </li>
+        </ul>
         </div>
       </div>
 

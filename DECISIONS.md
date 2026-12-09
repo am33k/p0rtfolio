@@ -15,6 +15,8 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Contact = mailto + copy-email button, no form**: no backend needed. Email: singhameek3@gmail.com (same as the resume).
 - **SEO URL from `NEXT_PUBLIC_SITE_URL`, falling back to Vercel's production URL**: no hard-coded domain to forget.
 - **Social image is a static `public/og.png` rendered from HTML** (not Next's generated route): static export writes the generated one without a file extension, which some hosts serve with the wrong content type.
+- **Contact links (Email, LinkedIn, GitHub) in the hero, full Contact section stays at the bottom**: many recruiters only skim the first screen; the bottom section is the expected closing call to action.
+- **Production hosting on Vercel, not the homelab**: uptime and no exposed home network; self-hosting is a separate lab project.
 - **Mobile menu closes on tap via a tiny client script**; it still opens and works without JavaScript.
 
 ## Design

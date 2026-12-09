@@ -10,12 +10,16 @@ Nav (+ mobile menu) · Hero · About · Labs (Proxmox homelab + topology diagram
 - Accessibility: skip link, visible focus, landmarks, AA contrast, 44px touch targets on key controls.
 - Concepts canvas (design history): https://claude.ai/artifact/2gUpphpQ6xW66XWvnQvmWV
 
+## Since v1.0
+- Hero: Email / LinkedIn / GitHub links under the buttons, so recruiters can reach out from the first screen.
+
 ## Next
 1. Deploy to Vercel (import `am33k/p0rtfolio`, defaults). Optional: custom domain → set `NEXT_PUBLIC_SITE_URL`.
 2. Add Wazuh SIEM lab to Labs once the Proxmox rebuild is running (already on the resume as "In progress").
 3. Homelab screenshots (redacted) in the Labs card once the `homelab` repo has them.
 4. Writeups section, hidden until 2–3 real posts exist. Ideas: Proxmox homelab build; Wazuh on Proxmox; anonymized real support fixes (symptom → diagnosis → fix).
-5. Projects section returns when there's new work (e.g. IT Helpdesk ticketing system).
+5. Homelab project: self-host a second copy of the site on Proxmox (LXC + Nginx/Caddy) behind a Cloudflare Tunnel, no open ports, logs into Wazuh. Vercel stays the public link. Good writeup.
+6. Projects section returns when there's new work (e.g. IT Helpdesk ticketing system).
 
 ## Open [CONFIRM] items
 - Is github.com/am33k/homelab public? (Labs links to it.)
