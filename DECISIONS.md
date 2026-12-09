@@ -27,6 +27,8 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Status badges** (Active / Complete / In progress / Planned / Archived) come from typed content; roadmap items always show Planned.
 - **GitHub icon is an inline SVG**: Lucide removed brand icons.
 - **Resume buttons are hidden until the PDF exists** (`site.resume.available`): no broken links.
+- **Public resume PDF is typeset by `scripts/resume/build.py`**, not the doc's own PDF export: the doc export ran to 4 pages of document-style type, so the script gives a compact 2-page resume layout matching the master's style.
+- **Public resume includes Wazuh as "In progress"** even while the site hides it: Phase 1 was real; add it to Labs once the Proxmox rebuild runs.
 
 ## Content rules
 

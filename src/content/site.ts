@@ -9,7 +9,7 @@ export const site = {
     linkedin: "https://www.linkedin.com/in/ameek-singh-65094a211",
   },
   // Set `available: true` once the PDF is in /public/resume/.
-  resume: { href: "/resume/ameek-singh-resume.pdf", available: false },
+  resume: { href: "/resume/ameek-singh-resume.pdf", available: true },
 };
 
 export const nav = [
