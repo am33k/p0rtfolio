@@ -12,7 +12,10 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 - **Motion + Lucide**: installed now, used only for purposeful animation and icons.
 - **Fonts self-hosted via `@fontsource-variable` (Inter + JetBrains Mono)**: no third-party font request at runtime; the build doesn't depend on Google Fonts.
 - **Content lives in `src/content/` as typed data**, separate from components, so Ameek can edit text without touching UI code.
-- **Contact = mailto + copy-email button, no form**: no backend needed.
+- **Contact = mailto + copy-email button, no form**: no backend needed. Email: singhameek3@gmail.com (same as the resume).
+- **SEO URL from `NEXT_PUBLIC_SITE_URL`, falling back to Vercel's production URL**: no hard-coded domain to forget.
+- **Social image is a static `public/og.png` rendered from HTML** (not Next's generated route): static export writes the generated one without a file extension, which some hosts serve with the wrong content type.
+- **Mobile menu closes on tap via a tiny client script**; it still opens and works without JavaScript.
 
 ## Design
 
@@ -37,7 +40,7 @@ Agreed design and technical decisions, one line of reasoning each. Newest at the
 
 - **Writeups section** (technical lab writeups as MDX, not a general blog): recruiters and SOC leads value documented hands-on work more than opinion posts.
 - **Writeups stay hidden until 2–3 real posts exist**: an empty or one-post blog looks worse than no blog.
-- **Section order:** Hero → About → Labs → Projects → Writeups → Experience → Skills → Education & Certs → Contact.
+- **Section order (v1):** Hero → About → Labs → Experience → Earlier development work → Skills → Education & Certs → Contact. Projects and Writeups slot in after Labs when they have content.
 - **Wazuh SIEM on hold** (site + writeups) until it's rebuilt on Proxmox; it moves off VMware Workstation.
 
 - Never show "earned" for certifications that aren't earned, only "In progress" or "Planned".

@@ -1,5 +1,6 @@
 import { Menu } from "lucide-react";
 import { nav, site } from "@/content/site";
+import { CloseMenuOnNavigate } from "./CloseMenuOnNavigate";
 
 export function Nav() {
   return (
@@ -34,7 +35,7 @@ export function Nav() {
         </ul>
 
         {/* Mobile menu: native <details>, no JS needed */}
-        <details className="group relative md:hidden">
+        <details id="mobile-menu" className="group relative md:hidden">
           <summary
             aria-label="Open menu"
             className="flex size-11 cursor-pointer list-none items-center justify-center rounded-lg border border-line-strong [&::-webkit-details-marker]:hidden"
@@ -58,6 +59,7 @@ export function Nav() {
             )}
           </ul>
         </details>
+        <CloseMenuOnNavigate id="mobile-menu" />
       </nav>
     </header>
   );
