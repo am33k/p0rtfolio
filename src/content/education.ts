@@ -17,7 +17,7 @@ export const education = [
     dates: "Sept 2022 – Apr 2025",
     notes: [
       "Coursework in full-stack development, databases, data science, QA/testing and AWS cloud computing (Docker, container deployment).",
-      "3.4–3.5 GPA across the final three semesters.",
+      "3.5 GPA across the final two semesters.",
     ],
   },
 ];

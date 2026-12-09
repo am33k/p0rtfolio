@@ -73,7 +73,7 @@ Early-career IT support and networking professional with a software engineering 
 **Advanced Diploma, Software Engineering Technology** · Centennial College · Sept 2022 – Apr 2025
 
 - Coursework in full-stack development, databases, data science, QA/testing and AWS cloud computing (Docker, container deployment).
-- 3.4–3.5 GPA across the final three semesters.
+- 3.5 GPA across the final two semesters.
 
 ## Certifications
 
