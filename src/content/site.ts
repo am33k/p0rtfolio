@@ -1,7 +1,18 @@
 // Site-wide content. Edit text here — components read from this file.
 
+// Production URL: set NEXT_PUBLIC_SITE_URL once there's a custom domain; on Vercel it falls back to the
+// project's production URL automatically.
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
 export const site = {
   name: "Ameek Singh",
+  title: "Ameek Singh — IT support, networking and security",
+  description:
+    "Early-career IT support and networking professional with a software engineering foundation, building hands-on toward security. Proxmox homelab, Geek Squad and FixiumX experience.",
   location: "Markham, ON",
   email: "singhameek3@gmail.com",
   links: {
