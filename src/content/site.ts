@@ -3,7 +3,7 @@
 export const site = {
   name: "Ameek Singh",
   location: "Markham, ON",
-  email: "singhameek3@gmail.com", // [CONFIRM] Gmail vs custom domain
+  email: "singhameek3@gmail.com",
   links: {
     github: "https://github.com/am33k",
     linkedin: "https://www.linkedin.com/in/ameek-singh-65094a211",
@@ -15,8 +15,21 @@ export const site = {
 export const nav = [
   { label: "Labs", href: "#labs" },
   { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];
+
+export const about = {
+  paragraphs: [
+    "My path into IT went through the retail floor: computing sales at Best Buy, then the Geek Squad bench, then Senior Advisor. Today I support my own clients through FixiumX, the IT services startup I co-founded, and help customers with devices and accounts as a Wireless Consultant at Staples.",
+    "I have an Advanced Diploma in Software Engineering Technology, and I'm now in Centennial College's Honours Bachelor of IT program, specializing in Computer & Communication Networks. Outside class, I run a Proxmox homelab where I practise and document what I learn.",
+    "Where I'm headed: IT support and help desk now, then a SOC or security analyst role, and eventually penetration testing. I'm also increasingly interested in AI security.",
+  ],
+};
+
+export const contact = {
+  lead: "I'm looking for Summer 2027 IT and security internships (in the GTA, across Canada or in the US) and part-time IT support work.",
+};
 
 export const hero = {
   status: "Open to Summer 2027 IT and security internships",
